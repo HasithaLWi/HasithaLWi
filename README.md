@@ -42,6 +42,6 @@ I am a **Full-Stack Developer** and Software Engineering student currently pursu
 ---
 
 ## 📫 Connect with Me
-* 💼 **LinkedIn:** 
-* 🌍 **Portfolio:** https://hasithalwi.github.io/Personal-Portfolio-Website/
+* 💼 **LinkedIn:** https://www.linkedin.com/in/hasitha-wijesinghe-964768415
+* 🌍 **Portfolio:** https://hasithawijesingheportfolio.vercel.app
 * 📧 **Email:** hasithawijesinghe2020@gmail.com
