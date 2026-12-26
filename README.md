@@ -27,18 +27,18 @@
 
 ---
 
-## About Me
+## 👋 About Me
 
 Software Engineering undergraduate building production **full-stack web platforms**, **cross-platform mobile apps**, **native desktop & systems utilities**, and **AI-assisted software** — with a focus on clean architecture, responsive UI craft, and dependable software engineering.
 
-- **Education:** Pursuing the **Higher National Diploma in Software Engineering (HDSE)** *(2025 – Present)* at the **Institute of Software Engineering (IJSE)**
-- **Leadership:** Member of the **IJSE Student Committee** *(2025 – Present)*; previously served as **Team Leader** for clinical predictive modeling (*Vitality Health Network*)
-- **Engineering Focus:** Full-Stack Web (`Next.js`, `React`, `Spring Boot`, `Express`), Mobile (`React Native`, `Expo`, `Kotlin`), Native Desktop & Systems (`Rust`, `Tauri v2`, `JavaFX`, `Electron`), and Applied AI (`Google Gemini`, `Groq`, `Pandas`, `Scikit-learn`)
-- **Based in:** Galle, Sri Lanka · Open to **Software Engineering Internships**, engineering collaborations, and remote projects
+- 🎓 **Education:** Pursuing the **Higher National Diploma in Software Engineering (HDSE)** *(2025 – Present)* at the **Institute of Software Engineering (IJSE)**
+- 🤝 **Leadership:** Member of the **IJSE Student Committee** *(2025 – Present)*; previously served as **Team Leader** for clinical predictive modeling (*Vitality Health Network*)
+- 🛠️ **Engineering Focus:** Full-Stack Web (`Next.js`, `React`, `Spring Boot`, `Express`), Mobile (`React Native`, `Expo`, `Kotlin`), Native Desktop & Systems (`Rust`, `Tauri v2`, `JavaFX`, `Electron`), and Applied AI (`Google Gemini`, `Groq`, `Pandas`, `Scikit-learn`)
+- 📍 **Based in:** Galle, Sri Lanka · Open to **Software Engineering Internships**, engineering collaborations, and remote projects
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 <div align="center">
   <a href="https://hasithawijesingheportfolio.vercel.app/projects" target="_blank" rel="noopener noreferrer">
@@ -67,9 +67,9 @@ Software Engineering undergraduate building production **full-stack web platform
 
 ---
 
-## Tech Stack & Engineering Toolkit
+## 🧰 Tech Stack & Engineering Toolkit
 
-**Languages**
+**💻 Languages**
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -81,7 +81,7 @@ Software Engineering undergraduate building production **full-stack web platform
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
 </p>
 
-**Frontend & Mobile**
+**📱 Frontend & Mobile**
 <p>
   <img src="https://img.shields.io/badge/React-09090B?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-09090B?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
@@ -94,7 +94,7 @@ Software Engineering undergraduate building production **full-stack web platform
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
 </p>
 
-**Backend, Databases & Cloud**
+**☁️ Backend, Databases & Cloud**
 <p>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -108,7 +108,7 @@ Software Engineering undergraduate building production **full-stack web platform
   <img src="https://img.shields.io/badge/Supabase-09090B?style=for-the-badge&logo=supabase&logoColor=10B981" alt="Supabase" />
 </p>
 
-**Desktop, Systems & Applied AI**
+**🖥️ Desktop, Systems & Applied AI**
 <p>
   <img src="https://img.shields.io/badge/Tauri_v2-09090B?style=for-the-badge&logo=tauri&logoColor=24C8DB" alt="Tauri v2" />
   <img src="https://img.shields.io/badge/Electron-09090B?style=for-the-badge&logo=electron&logoColor=47848F" alt="Electron" />
@@ -122,7 +122,7 @@ Software Engineering undergraduate building production **full-stack web platform
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 </p>
 
-**Tools, Design & 3D**
+**🎨 Tools, Design & 3D**
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
@@ -135,16 +135,16 @@ Software Engineering undergraduate building production **full-stack web platform
 
 ---
 
-## Education, Credentials & Leadership
+## 🎓 Education, Credentials & Leadership
 
-- **Higher National Diploma in Software Engineering (HDSE)** — *Institute of Software Engineering (IJSE)* · `2025 – Present`
-- **IJSE Student Committee Member** — *Institute of Software Engineering (IJSE)* · `2025 – Present`
-- **Supervised Machine Learning: Regression and Classification** — *DeepLearning.AI & Stanford Online (Coursera)* · [Verify (`H4DT7XS4K9F6`)](https://coursera.org/verify/H4DT7XS4K9F6)
-- **G.C.E. Advanced Level (Physical Science Stream)** — *St. Aloysius College, Galle* · `2023`
+- 🏫 **Higher National Diploma in Software Engineering (HDSE)** — *Institute of Software Engineering (IJSE)* · `2025 – Present`
+- 🤝 **IJSE Student Committee Member** — *Institute of Software Engineering (IJSE)* · `2025 – Present`
+- 📜 **Supervised Machine Learning: Regression and Classification** — *DeepLearning.AI & Stanford Online (Coursera)* · [Verify (`H4DT7XS4K9F6`)](https://coursera.org/verify/H4DT7XS4K9F6)
+- 🏅 **G.C.E. Advanced Level (Physical Science Stream)** — *St. Aloysius College, Galle* · `2023`
 
 ---
 
-## GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
   <img
@@ -167,7 +167,7 @@ Software Engineering undergraduate building production **full-stack web platform
 
 ---
 
-## Connect
+## 🤝 Connect
 
 <p>
   <strong>Portfolio:</strong> <a href="https://hasithawijesingheportfolio.vercel.app">hasithawijesingheportfolio.vercel.app</a><br />
