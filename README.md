@@ -63,7 +63,7 @@ Software Engineering undergraduate building production **full-stack web platform
 | **PureClip & PixelScan** | Media Privacy & Binary Image Engines | Electron, Python, FFmpeg 7.1, Custom `.icomp` Codecs | [PureClip](https://github.com/HasithaLWi/video-formatter) · [PixelScan](https://github.com/HasithaLWi/img-cmp-python) |
 | **Vitality Health & SubDual** | Clinical Risk Modeling & Browser Extension | Python, Pandas, Scikit-learn, Jupyter / React, TypeScript | [Vitality Health](https://github.com/HasithaLWi/modeling-for-vitality-health-network) · [SubDual](https://github.com/HasithaLWi/duel-subtitle-player) |
 
-> Browse all **15 projects & interactive case studies** — including **Ovriax POS** *(offline Rust + Tauri + Svelte 5 + SQLite retail POS, Private Repo)*, **Serenity Mental Health Therapy Center** *(JavaFX + Hibernate ORM)*, and **CyberCircuit** *(Expo + React Native Skia)* — at **[hasithawijesingheportfolio.vercel.app/projects](https://hasithawijesingheportfolio.vercel.app/projects)**.
+> Browse all **15 projects & interactive case studies** — at **[hasithawijesingheportfolio.vercel.app/projects](https://hasithawijesingheportfolio.vercel.app/projects)**.
 
 ---
 
