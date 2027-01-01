@@ -7,7 +7,7 @@
 
   <a href="https://hasithawijesingheportfolio.vercel.app" target="_blank" rel="noopener noreferrer">
     <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=1100&color=10B981&center=true&vCenter=true&width=760&height=36&lines=HDSE+Undergraduate+%40+IJSE+%C2%B7+Student+Committee+Member;Full-Stack+Web+%E2%80%94+Next.js+%C2%B7+React+%C2%B7+Spring+Boot+%C2%B7+Express;Mobile+Apps+%E2%80%94+React+Native+%C2%B7+Expo+%C2%B7+Kotlin+Jetpack+Compose;Desktop+%26+Systems+%E2%80%94+Rust+%C2%B7+Tauri+v2+%C2%B7+Electron+%C2%B7+JavaFX;Applied+AI+%E2%80%94+Google+Gemini+API+%C2%B7+Groq+%C2%B7+Python+%C2%B7+Scikit-learn"
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=1100&color=10B981&center=true&vCenter=true&width=760&height=36&lines=HDSE+Undergraduate+%40+IJSE;Full-Stack+Web+%E2%80%94+Next.js+%C2%B7+React+%C2%B7+Spring+Boot+%C2%B7+Express;Mobile+Apps+%E2%80%94+React+Native+%C2%B7+Expo+%C2%B7+Kotlin+Jetpack+Compose;Desktop+%26+Systems+%E2%80%94+Rust+%C2%B7+Tauri+v2+%C2%B7+Electron+%C2%B7+JavaFX;Applied+AI+%E2%80%94+Google+Gemini+API+%C2%B7+Groq+%C2%B7+Python+%C2%B7+Scikit-learn"
       alt="Role Switcher — Full-Stack, Mobile, Desktop Systems & AI"
     />
   </a>
